@@ -2,7 +2,7 @@
 #EXT-X-APP
 #EXT-X-APTV-TYPE
 #EXT-X-SUB-URL https://raw.githubusercontent.com/yikp/iTV/main/iptv.m3u
-#EXT-X-GENERATED-TIME: 2026-11-23 04:44:11
+#EXT-X-GENERATED-TIME: 2026-11-30 05:06:44
 
 #EXTINF:-1 tvg-id="cctv1" tvg-name="cctv1" tvg-logo="https://raw.githubusercontent.com/yikp/iTV/main/logos/cctv1.png" group-title="高清", cctv1 
 http://10.10.1.77:7777/rtp/239.94.0.31:5140
@@ -234,10 +234,10 @@ http://10.10.1.77:7777/rtp/239.94.1.68:5140
 http://10.10.1.77:7777/rtp/239.94.1.56:5140
 #EXTINF:-1 tvg-id="蓉城先锋" tvg-name="蓉城先锋" tvg-logo="https://raw.githubusercontent.com/yikp/iTV/main/logos/蓉城先锋.png" group-title="高清", 蓉城先锋 
 http://10.10.1.77:7777/rtp/239.94.1.57:5140
-#EXTINF:-1 tvg-id="东方财经" tvg-name="东方财经" tvg-logo="https://raw.githubusercontent.com/yikp/iTV/main/logos/东方财经.png" group-title="高清", 东方财经 
-http://10.10.1.77:7777/rtp/239.94.1.59:5140
 #EXTINF:-1 tvg-id="4K视界" tvg-name="4K视界" tvg-logo="https://raw.githubusercontent.com/yikp/iTV/main/logos/4K视界.png" group-title="4K", 4K视界 
 http://10.10.1.77:7777/rtp/239.94.1.60:5140
+#EXTINF:-1 tvg-id="东方财经" tvg-name="东方财经" tvg-logo="https://raw.githubusercontent.com/yikp/iTV/main/logos/东方财经.png" group-title="高清", 东方财经 
+http://10.10.1.77:7777/rtp/239.94.1.59:5140
 #EXTINF:-1 tvg-id="4K纪实" tvg-name="4K纪实" tvg-logo="https://raw.githubusercontent.com/yikp/iTV/main/logos/4K纪实.png" group-title="4K", 4K纪实 
 http://10.10.1.77:7777/rtp/239.94.1.69:5140
 #EXTINF:-1 tvg-id="4K少儿" tvg-name="4K少儿" tvg-logo="https://raw.githubusercontent.com/yikp/iTV/main/logos/4K少儿.png" group-title="4K", 4K少儿 
@@ -298,14 +298,14 @@ http://10.10.1.77:7777/rtp/239.94.1.148:5140
 http://10.10.1.77:7777/rtp/239.94.1.149:5140
 #EXTINF:-1 tvg-id="绚影4K" tvg-name="绚影4K" tvg-logo="https://raw.githubusercontent.com/yikp/iTV/main/logos/绚影4K.png" group-title="4K", 绚影4K 
 http://10.10.1.77:7777/rtp/239.94.1.150:5140
-#EXTINF:-1 tvg-id="茶频道" tvg-name="茶频道" tvg-logo="https://raw.githubusercontent.com/yikp/iTV/main/logos/茶频道.png" group-title="高清", 茶频道 
-http://10.10.1.77:7777/rtp/239.94.1.154:5140
 #EXTINF:-1 tvg-id="天元围棋" tvg-name="天元围棋" tvg-logo="https://raw.githubusercontent.com/yikp/iTV/main/logos/天元围棋.png" group-title="高清", 天元围棋 
 http://10.10.1.77:7777/rtp/239.94.1.152:5140
-#EXTINF:-1 tvg-id="乐龄学堂" tvg-name="乐龄学堂" tvg-logo="https://raw.githubusercontent.com/yikp/iTV/main/logos/乐龄学堂.png" group-title="高清", 乐龄学堂 
-http://10.10.1.77:7777/rtp/239.94.1.155:5140
 #EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://raw.githubusercontent.com/yikp/iTV/main/logos/快乐垂钓.png" group-title="高清", 快乐垂钓 
 http://10.10.1.77:7777/rtp/239.94.1.153:5140
+#EXTINF:-1 tvg-id="茶频道" tvg-name="茶频道" tvg-logo="https://raw.githubusercontent.com/yikp/iTV/main/logos/茶频道.png" group-title="高清", 茶频道 
+http://10.10.1.77:7777/rtp/239.94.1.154:5140
+#EXTINF:-1 tvg-id="乐龄学堂" tvg-name="乐龄学堂" tvg-logo="https://raw.githubusercontent.com/yikp/iTV/main/logos/乐龄学堂.png" group-title="高清", 乐龄学堂 
+http://10.10.1.77:7777/rtp/239.94.1.155:5140
 #EXTINF:-1 tvg-id="亲子趣学4k" tvg-name="亲子趣学4k" tvg-logo="https://raw.githubusercontent.com/yikp/iTV/main/logos/亲子趣学4k.png" group-title="4K", 亲子趣学4k 
 http://10.10.1.77:7777/rtp/239.94.1.156:5140
 #EXTINF:-1 tvg-id="4K乐享超清" tvg-name="4K乐享超清" tvg-logo="https://raw.githubusercontent.com/yikp/iTV/main/logos/4K乐享超清.png" group-title="4K", 4K乐享超清 
@@ -328,10 +328,10 @@ http://10.10.1.77:7777/rtp/239.94.1.172:5140
 http://10.10.1.77:7777/rtp/239.94.1.173:5140
 #EXTINF:-1 tvg-id="CHC影迷电影" tvg-name="CHC影迷电影" tvg-logo="https://raw.githubusercontent.com/yikp/iTV/main/logos/CHC影迷电影.png" group-title="高清", CHC影迷电影 
 http://10.10.1.77:7777/rtp/239.94.1.174:5140
-#EXTINF:-1 tvg-id="欢笑剧场4K" tvg-name="欢笑剧场4K" tvg-logo="https://raw.githubusercontent.com/yikp/iTV/main/logos/欢笑剧场4K.png" group-title="4K", 欢笑剧场4K 
-http://10.10.1.77:7777/rtp/239.94.1.176:5140
 #EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="https://raw.githubusercontent.com/yikp/iTV/main/logos/CHC动作电影.png" group-title="高清", CHC动作电影 
 http://10.10.1.77:7777/rtp/239.94.1.175:5140
+#EXTINF:-1 tvg-id="欢笑剧场4K" tvg-name="欢笑剧场4K" tvg-logo="https://raw.githubusercontent.com/yikp/iTV/main/logos/欢笑剧场4K.png" group-title="4K", 欢笑剧场4K 
+http://10.10.1.77:7777/rtp/239.94.1.176:5140
 #EXTINF:-1 tvg-id="多彩文体4K" tvg-name="多彩文体4K" tvg-logo="https://raw.githubusercontent.com/yikp/iTV/main/logos/多彩文体4K.png" group-title="4K", 多彩文体4K 
 http://10.10.1.77:7777/rtp/239.94.1.176:5140
 #EXTINF:-1 tvg-id="四川卫视4K" tvg-name="四川卫视4K" tvg-logo="https://raw.githubusercontent.com/yikp/iTV/main/logos/四川卫视4K.png" group-title="4K", 四川卫视4K 
